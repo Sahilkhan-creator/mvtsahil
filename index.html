@@ -159,7 +159,7 @@ const PROJECTS=[
 const VIS={mint:'<div class="pl"></div>'.repeat(4),prove:Array.from({length:28},(_,i)=>`<i class="${i<11||i==12||i==13?'on':i==14?'now':''}"></i>`).join(''),last:Array.from({length:25},(_,i)=>`<i class="${i==12?'l':''}"></i>`).join('')};
 function renderProjects(el,n){el.innerHTML=PROJECTS.slice(0,n||9).map((p,i)=>`<article class="pj rv"><div class="vis v-${p.vis}" aria-hidden="true">${VIS[p.vis]}</div><div><span class="mono">${p.id} — ${p.cat}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="tags"><span class="st">${p.status}</span>${p.tags.map(t=>`<span>${t}</span>`).join('')}</div>${p.url?`<a class="btn p" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.cta} ↗</a>`:`<span class="btn" aria-disabled="true">${p.cta}</span>`}</div></article>`).join('');watch()}
 // ===== EDIT: contact + socials. Leave url '' to hide a link =====
-const EMAIL='your-email@example.com'; // TODO: replace with your real email
+const EMAIL='mineblade3535@gmail.com'; // TODO: replace with your real email
 const SOCIALS=[
 {n:'GitHub',u:'https://github.com/Sahilkhan-creator',i:'<path d="M9 19c-4 1.5-4-2-6-2m12 4v-3.5a3 3 0 0 0-.8-2.3c2.800-.3 5.800-1.400 5.800-6.200a4.800 4.800 0 0 0-1.300-3.300 4.500 4.500 0 0 0-.1-3.300s-1.100-.3-3.500 1.300a12 12 0 0 0-6.200 0C6.500 2.700 5.400 3 5.400 3a4.500 4.500 0 0 0-.1 3.300A4.800 4.800 0 0 0 4 9.600c0 4.800 3 5.900 5.800 6.200a3 3 0 0 0-.8 2.300V21"/>'},
 {n:'MintPrompt',u:'https://mintprompt.in',i:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'},
